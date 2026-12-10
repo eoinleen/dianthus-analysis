@@ -2,6 +2,10 @@
 
 Versions match `NOTEBOOK_VERSION` in the notebook and the Git tags.
 
+## v34 — 2026-12
+- Colour and marker belong to the sample, not to its Kd rank in each panel. Before, the tightest binder in each readout took blue circles, so a sample could swap colour and marker between the TRIC and spectral-shift rows (and in the Hill figures).
+- Legend order is fixed per run: `OVERLAY_SAMPLES` if set, otherwise M1 first then natural sort (K6 < K11 < K27 < K29 < K33 < K48 < K63). Previously sorted by Kd.
+
 ## v33 — 2026-11 (first release in this repository)
 - Two-site model (`FIT_MODEL = "two_site"`; `TWO_SITE_KD2_NM` to fix Kd2); unresolved two-site fits flagged and marked N.D.
 - Diagnostics on every sample: ΔAICc vs 1:1, non-specific, Hill and two-site; Hill EC50 / n_H saved.
